@@ -141,12 +141,48 @@ I am fortunate to be supported by a [Simons Dissertation Fellowship](https://www
 
 # Other writing
 
-1. [Uniqueness of tangent flows in mean curvature flow](https://mike-law.github.io/files/ThesisMCF.pdf). Undergraduate honors thesis, ANU. Advised by [Prof. Ben Andrews](https://maths-people.anu.edu.au/~andrews/).
-2. [Characteristic classes for the differential geometer](https://mike-law.github.io/files/char_classes.pdf). Term paper for <em>Gauge Theory and Symplectic Geometry</em>, ANU.
-3. [The No Wandering Domains theorem](https://mike-law.github.io/files/NWD_Theorem.pdf). Term paper for <em>Riemann Surfaces</em>, ANU.
-4. [Jacobi fields, conjugate points and some applications](https://mike-law.github.io/files/jacobi_fields.pdf). Term paper for <em>Differential Geometry</em>, ANU.
-5. [Topological phases in quantum systems with quantum group symmetries](https://vrs.amsi.org.au/wp-content/uploads/sites/84/2021/01/law_michael_vrs-report.pdf.pdf). AMSI VRS research report, Australian Mathematical Sciences Institute/University of Melbourne. Advised by [Dr. Thomas Quella](https://sites.google.com/view/thomas-quella/home/).
-6. [Label-noise robust twin auxiliary classifier GANs](https://mike-law.github.io/files/TACGAN_with_label_noise.pdf). Research report for SCIE30001, University of Melbourne. Advised by [Dr. Mingming Gong](https://mingming-gong.github.io/index.html).
+1. Symmetry, stability, and classification of Ricci solitons. <em>PhD thesis, MIT.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/mikelaw-thesis-final.pdf) [[thesis defense slides]](https://mike-law.github.io/files/thesis-defense-slides-noack.pdf)</span>
+    <button type="button"
+    aria-expanded="false"
+    aria-controls="abstract-phd-thesis"
+    style="border: 0; background: none; padding: 0; font-size: 0.8em; color: inherit; cursor: pointer;"
+    onclick="const a = document.getElementById(this.getAttribute('aria-controls')); a.hidden = !a.hidden; this.setAttribute('aria-expanded', String(!a.hidden)); this.querySelector('span').style.transform = a.hidden ? 'rotate(0deg)' : 'rotate(90deg)';">
+    <span aria-hidden="true" style="display: inline-block; transition: transform 0.15s ease;">▶</span> abstract
+    </button>
+    <div id="abstract-phd-thesis" hidden style="font-size: 0.8em; line-height: 1.5; margin-top: 0.5em;">
+    <p>Ricci solitons provide models for singularity formation and resolution in Ricci flow, while Ricci-flat asymptotically locally Euclidean (ALE) spaces arise as local models for the degeneration and desingularization of Einstein metrics. In this thesis, we develop a symmetry principle for steady and expanding gradient Ricci solitons and Ricci-flat ALE spaces under suitable asymptotic conditions. The principle relates symmetries at infinity to global isometries through dimension bounds on the kernel of the relevant Lichnerowicz operator. This kernel measures an obstruction to extending asymptotic symmetries and is closely connected to linear stability.</p>
+    <p>In a complementary direction, we establish uniqueness and stability results for Appleton's noncollapsed steady gradient Ricci solitons. We prove uniqueness, up to scaling and isometry, within Appleton's ansatz on complex line bundles over positive Kähler–Einstein manifolds. We then prove strict linear stability of the four-dimensional examples on $\mathcal{O}_{\mathbb{CP}^1}(-k)$, $k \geq 3$, using their cohomogeneity one and conformally Kähler structure.</p>
+    <p>Applying the symmetry principle, we characterize the Bryant solitons and the four-dimensional Appleton solitons under analytical hypotheses implied by strict linear stability. More generally, we classify four-dimensional steady gradient Ricci solitons with vanishing weighted Lichnerowicz kernel that are asymptotically cylindrical with link $SU(2)/\Gamma$, where $\Gamma$ is a finite subgroup of $SU(2)$, showing that they are quotients of Bryant or Appleton solitons. For asymptotic links $L(p,q)$ with $q \not \equiv \pm 1 \pmod p$, the same kernel assumption yields an effective isometric action of the two-torus. In the Ricci-flat ALE setting, bounds on the Lichnerowicz kernel yield characterizations of Eguchi–Hanson space and its higher-dimensional Calabi analogs.</p>
+    </div>
+    <div style="height: 0.4em;"></div>
+
+2. Uniqueness of tangent flows in mean curvature flow. <em>Undergraduate honors thesis, ANU.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/ThesisMCF.pdf)</span>
+    <button type="button"
+    aria-expanded="false"
+    aria-controls="abstract-ug-thesis"
+    style="border: 0; background: none; padding: 0; font-size: 0.8em; color: inherit; cursor: pointer;"
+    onclick="const a = document.getElementById(this.getAttribute('aria-controls')); a.hidden = !a.hidden; this.setAttribute('aria-expanded', String(!a.hidden)); this.querySelector('span').style.transform = a.hidden ? 'rotate(0deg)' : 'rotate(90deg)';">
+    <span aria-hidden="true" style="display: inline-block; transition: transform 0.15s ease;">▶</span> abstract
+    </button>
+    <div id="abstract-ug-thesis" hidden style="font-size: 0.8em; line-height: 1.5; margin-top: 0.5em;">
+    <p>Tangent flows are limits obtained by rescaling solutions of mean curvature flow as they approach singularities. They are concrete geometric models of singularities, and are key to understanding the kinds of singularities that can occur. However, tangent flows are inherently defined as limits in a subconvergent sense, and this leaves open the possibility that two tangent flows associated to a given singularity look wildly different. The question of whether tangent flows are unique remains a major open problem, and an affirmative answer has striking implications for the singular set.</p>
+    <p>Uniqueness of tangent flows has long been known to hold for convex mean curvature flows in all dimensions and for all mean curvature flows in the plane (i.e. for the curve shortening flow). On the other hand, uniqueness under weaker assumptions has only recently shown promising signs of progress. This thesis details some of this recent work. The central result we present is that uniqueness of tangent flows holds too for mean convex mean curvature flows in all dimensions. To prove this, we will explain the work of Schulze and Colding–Minicozzi on the uniqueness of compact and cylindrical tangent flows respectively. We assume no prior familiarity with the mean curvature flow, so this thesis doubly functions as an entry point to this fascinating area of mathematics.</p>
+    </div>
+    <div style="height: 0.4em;"></div>
+    
+3. Characteristic classes for the differential geometer. <em>Term paper for Gauge Theory and Symplectic Geometry, ANU.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/char_classes.pdf)</span>
+    <div style="height: 0.4em;"></div>
+
+4. The No Wandering Domains theorem. <em>Term paper for Riemann Surfaces, ANU.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/NWD_Theorem.pdf)</span>
+    <div style="height: 0.4em;"></div>
+
+5. Jacobi fields, conjugate points and some applications. <em>Term paper for Differential Geometry, ANU.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/jacobi_fields.pdf)</span>
+    <div style="height: 0.4em;"></div>
+
+6. Topological phases in quantum systems with quantum group symmetries. <em>AMSI VRS research report, Australian Mathematical Sciences Institute/University of Melbourne.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/VRS_report.pdf)</span>
+    <div style="height: 0.4em;"></div>
+
+7. Label-noise robust twin auxiliary classifier GANs. <em>Research report for SCIE30001, University of Melbourne.</em> <span style="font-size: 0.8em;">[[pdf]](https://mike-law.github.io/files/TACGAN_with_label_noise.pdf)</span>
 
 
 <script>
